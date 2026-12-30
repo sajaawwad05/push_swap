@@ -1,20 +1,20 @@
 #include "../push_swap.h"
 
-int init_stack(t_node **a, int argc, char **argv)
+int	init_stack(t_node **a, char **args)
 {
     int     i;
     t_node  *node;
 
-    i = 1;
-    while (i < argc)
+    i = 0;
+    while (args[i])
     {
-        node = new_node(ft_atoi(argv[i]));
+        node = new_node(ft_atoi(args[i]));
         if (!node)
         {
             free_stack(a);
             return (-1);
         }
-        ft_lstadd_back(a, node);
+        stack_add_back(a, node);
         i++;
     }
     return (0);

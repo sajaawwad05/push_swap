@@ -4,6 +4,7 @@
 
 # include <stdlib.h>
 # include <unistd.h>
+#include "libft/libft.h"
 
 typedef struct s_node
 {
@@ -12,11 +13,13 @@ typedef struct s_node
 }   t_node;
 
 t_node   *new_node(int value);
-t_node	*ft_lstlast(t_node *node);
-void     ft_lstadd_back(t_node **stack, t_node *node);
+t_node	*stack_last(t_node *node);
+void     stack_add_back(t_node **stack, t_node *node);
 void     free_stack(t_node **stack);
 void     print_stack(t_node *stack);
-int	ft_atoi(const char *str);
-int	init_stack(t_node **a, int argc, char **argv);
+int init_stack(t_node **a, int argc, char **argv);
+char    **split_args(int argc, char **argv);
+int    validate_number(char *str);
+int	validate_args(char **args);
 #endif
 
