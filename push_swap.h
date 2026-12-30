@@ -17,7 +17,7 @@ t_node	*stack_last(t_node *node);
 void     stack_add_back(t_node **stack, t_node *node);
 void     free_stack(t_node **stack);
 void     print_stack(t_node *stack);
-int init_stack(t_node **a, int argc, char **argv);
+int init_stack(t_node **a, char **args);
 char    **split_args(int argc, char **argv);
 int    validate_number(char *str);
 int	validate_args(char **args);

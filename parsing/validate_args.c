@@ -24,7 +24,7 @@ int	validate_args(char **args)
     int i;
 
     i = 0;
-    if (!args)
+    if (!args || !args[0])
         return (0);
     while (args[i])
     {
