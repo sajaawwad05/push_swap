@@ -26,5 +26,8 @@ void	sa(t_node **a);
 void	sb(t_node **b);
 void	ss(t_node **a, t_node **b);
 
+void	pa(t_node **a, t_node **b);
+void	pb(t_node **a, t_node **b);
+
 #endif
 
