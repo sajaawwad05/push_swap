@@ -4,7 +4,7 @@
 
 # include <stdlib.h>
 # include <unistd.h>
-#include "libft/libft.h"
+//#include "libft/libft.h"
 
 typedef struct s_node
 {
@@ -21,5 +21,10 @@ int init_stack(t_node **a, char **args);
 char    **split_args(int argc, char **argv);
 int    validate_number(char *str);
 int	validate_args(char **args);
+
+void	sa(t_node **a);
+void	sb(t_node **b);
+void	ss(t_node **a, t_node **b);
+
 #endif
 
